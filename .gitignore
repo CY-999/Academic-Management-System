@@ -1,0 +1,36 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+Debug/
+Release/
+x64/
+x86/
+ipch/
+*.exe
+*.obj
+*.obj.enc
+*.pdb
+*.ilk
+*.tlog
+*.idb
+*.lastbuildstate
+*.exe.recipe
+*.vcxproj.FileListAbsolute.txt
+
+# Local runtime output and data backups
+*.log
+*.tmp
+/log/
+/export/
+/data/*
+!/data/Administrator.txt
+!/data/Course.txt
+!/data/Student.txt
+!/data/Teacher.txt
+/import/*
+!/import/Crs.csv
+!/import/Stu.csv
+!/import/Tch.csv
